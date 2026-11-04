@@ -1,6 +1,6 @@
 cask "calendarplusplus" do
-  version "1.1.2"
-  sha256 "c28ebaf16fbb451bcbbec8be78d91208c79853081f7afe7aad9865453328e567"
+  version "1.1.3"
+  sha256 "9517c4d15349696341f0b54a1fb193456afa8fd6454473090cddea7061688dde"
 
   url "https://github.com/rursache/CalendarPlusPlus/releases/download/v#{version}/CalendarPlusPlus-#{version}.zip"
   name "Calendar++"
