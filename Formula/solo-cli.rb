@@ -1,8 +1,8 @@
 class SoloCli < Formula
   desc "Terminal-based user interface for SOLO.ro (Romanian PFA accounting)"
   homepage "https://github.com/rursache/solo-cli"
-  url "https://github.com/rursache/solo-cli/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "6aa2493d3ef9c297621931ca0d4e0e1108742b0ea345d4d0c47f97a8d20cd8cb"
+  url "https://github.com/rursache/solo-cli/archive/refs/tags/v1.9.1.tar.gz"
+  sha256 "dc72bf0f8fb07b3c79bfadaa4530e74061494116e2aa7c4e9732a1339ebcf3b0"
   license "MIT"
 
   head "https://github.com/rursache/solo-cli.git", branch: "master"
